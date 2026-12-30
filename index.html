@@ -1,106 +1,58 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>My Portfolio</title>
-  <link rel="stylesheet" href="index.css" />
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Dandetikar Akshitha Bai — Web Developer and aspiring Data Analyst.">
+<meta name="theme-color" content="#0b1020">
+<title>Dandetikar Akshitha Bai | Web Developer & Data Analyst</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="index.css"><script src="index.js" defer></script>
 </head>
 <body>
-  <!-- Navbar -->
-  <nav class="navbar">
-    <div class="logo">My Portfolio<span class="dot"></span></div>
-    <ul class="nav-links" id="navLinks">
-      <li><a href="#home">Home</a></li>
-      <li><a href="#about">About</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-  </nav>
-
-  
-  <section id="home" class="hero">
-    <div class="hero-content">
-      <h1 class="fade-in">Hello, I'm <span class="highlight">Dandetikar Akshitha Bai</span></h1>
-      <p class="fade-in-delay">A creative <span id="typewriter"></span></p>
-      <a href="#projects" class="btn explore-btn">Explore My Work</a>
-    </div>
-  </section>
-
-  <!-- About Section -->
-  <section id="about" class="about">
-    <h2>About Me</h2>
-    <div class="about-container">
-      <div class="about-text">
-        <p>
-          Hey there 👋 I’m <b>Dandetikar Akshitha</b>, a Computer Science Engineering student 
-          who believes that <b>code is not just logic, it’s art</b>.  
-          My journey in tech started with simple HTML pages, but soon turned into a passion for 
-          <b>crafting digital experiences</b> that connect with people.
-        </p>
-    
-        <p>
-           I am a passionate web developer focused on building cleanand responsive websites.
-          I enjoy transforming <b>complex ideas into simple, elegant solutions</b> — whether that means 
-          building responsive websites, experimenting with interactive designs, or solving tough 
-          problems with clean code. 🌟  
-        </p>
-
-      </div>
-      
-    </div>
-  </section>
-
-  <!-- Social Links -->
-  <section class="links">
-    <a id="lin" href="https://www.linkedin.com/in/dandetikar-akshitha-bai-3b498837a/" target="_blank" rel="noopener">My LinkedIn Profile</a><br><br>
-    <a id="git" href="https://github.com/Dandetikarakshitha" target="_blank" rel="noopener">My GitHub Profile</a><br><br>
-  </section>
-
-  <!-- Skills Section -->
-  <section id="skills" class="skills">
-    <h2>My Skills</h2>
-    <div class="skill-list">
-      <span>HTML</span><br>
-      <span>CSS</span><br>
-      <span>JavaScript</span><br>
-      <span>Python</span><br>
-    </div>
-  </section>
-
-  <!-- Projects Section -->
-  <section id="projects" class="projects">
-    <h2>Projects</h2>
-    <div class="project-list">
-      <div class="project-card slide-up">
-        <h3>Portfolio Website</h3>
-        <p>A responsive personal portfolio website.</p>
-      </div>
-      <div class="project-card slide-up">
-        <h3>Weather Dashboard</h3>
-        <p>Real-time weather forecasting app using APIs.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- Contact Section -->
-  <section id="contact" class="contact">
-    <h2>Contact Me</h2>
-    <form>
-      <input type="text" placeholder="Your Name" required />
-      <input type="email" placeholder="Your Email" required />
-      <textarea placeholder="Your Message" required></textarea>
-      <button type="submit" class="btn">Send</button>
-    </form>
-  </section>
-  
-  <!-- Footer -->
-  <footer>
-    <p>&copy; 2025 Dandetikar Akshitha</p>
-  </footer>
-
-  <script src="index.js"></script>
-</body>
-</html>
-
+<header class="site-header"><nav class="navbar container" aria-label="Main navigation">
+<a class="logo" href="#home">AKSHI<span>.</span></a>
+<button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
+<ul class="nav-links" id="navLinks">
+<li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#services">What I Do</a></li><li><a href="#projects">Projects</a></li><li><a href="#education">Education</a></li><li><a class="nav-contact" href="#contact">Contact</a></li>
+</ul></nav></header>
+<main>
+<section class="hero section" id="home"><div class="glow glow-one"></div><div class="glow glow-two"></div><div class="container hero-content">
+<p class="eyebrow"><span class="status-dot"></span> COMPUTER SCIENCE ENGINEERING STUDENT</p>
+<h1>Hi, I'm <span class="gradient-text">Akshitha Bai.</span><br><span id="typewriter">Web Developer</span><span class="cursor">|</span><br><span class="and-line">& Data Analyst.</span></h1>
+<p class="hero-description">I build responsive, user-friendly websites and explore data to uncover meaningful insights. Interested in combining development, analytics and Generative AI to create useful digital solutions.</p>
+<div class="hero-actions"><a class="button button-primary" href="#projects">Explore my work ↗</a><a class="button button-secondary" href="#contact">Let's connect</a></div>
+<div class="hero-meta"><span>Web Development</span><span>Data Analytics</span><span>Generative AI</span></div>
+</div><a class="scroll-cue" href="#about">SCROLL TO EXPLORE ↓</a></section>
+<section class="section" id="about"><div class="container"><div class="section-heading"><p class="eyebrow">01 / ABOUT ME</p><h2>Creative with code. <span class="gradient-text">Curious about data.</span></h2></div>
+<div class="about-grid"><div class="about-copy"><p class="lead">Hello! I'm <strong>Dandetikar Akshitha Bai</strong>, a Computer Science Engineering student interested in both web development and data analytics.</p>
+<p>On the development side, I enjoy creating clean, responsive and interactive websites using HTML, CSS and JavaScript. I like turning ideas into simple digital experiences that are easy to use.</p>
+<p>On the analytics side, I work with Python and data-focused libraries to understand datasets, clean information, explore patterns and communicate findings. I'm also learning how Generative AI can support analysis and development workflows.</p>
+<p>My goal is to keep growing as a versatile technology professional who can build useful applications and make data more understandable.</p>
+<a class="text-link" href="https://www.linkedin.com/in/dandetikar-akshitha-bai-3b498837a/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn ↗</a></div>
+<aside class="focus-card"><p class="card-kicker">MY INTERESTS</p><h3>Two sides of technology</h3><ul><li>Building responsive websites</li><li>Creating interactive user experiences</li><li>Cleaning and analysing data</li><li>Visualising insights</li><li>Exploring AI-powered solutions</li></ul></aside></div></div></section>
+<section class="section section-alt" id="skills"><div class="container"><div class="section-heading"><p class="eyebrow">02 / MY TOOLKIT</p><h2>Skills across <span class="gradient-text">two domains.</span></h2><p class="section-intro">Technologies and concepts I'm learning and applying in my projects.</p></div>
+<div class="skills-grid">
+<article class="skill-card"><span class="skill-number">01</span><h3>Web Development</h3><div class="tag-list"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Responsive Design</span><span>DOM Manipulation</span></div></article>
+<article class="skill-card"><span class="skill-number">02</span><h3>Data Analytics</h3><div class="tag-list"><span>Python</span><span>NumPy</span><span>Pandas</span><span>SQL</span><span>Excel</span><span>Data Cleaning</span><span>EDA</span></div></article>
+<article class="skill-card"><span class="skill-number">03</span><h3>Data Visualization</h3><div class="tag-list"><span>Matplotlib</span><span>Seaborn</span><span>Power BI</span><span>Charts & Dashboards</span></div></article>
+<article class="skill-card"><span class="skill-number">04</span><h3>Tools & AI</h3><div class="tag-list"><span>Git</span><span>GitHub</span><span>VS Code</span><span>Generative AI</span><span>Prompt Engineering</span></div></article>
+</div><p class="small-note">Skill list represents my learning and practice. Project links will show practical examples of my work.</p></div></section>
+<section class="section" id="services"><div class="container"><div class="section-heading"><p class="eyebrow">03 / WHAT I DO</p><h2>From digital experiences <span class="gradient-text">to data insights.</span></h2></div>
+<div class="services-grid"><article class="service-card"><div class="service-icon">&lt;/&gt;</div><p class="card-kicker">01 — WEB DEVELOPMENT</p><h3>Build for the browser.</h3><p>Develop responsive web pages and interactive interfaces with a focus on usability, structure and clean design.</p><div class="tag-list"><span>Websites</span><span>UI Development</span><span>Responsive Layouts</span></div></article>
+<article class="service-card"><div class="service-icon">⌁</div><p class="card-kicker">02 — DATA ANALYTICS</p><h3>Find the story in data.</h3><p>Prepare and explore datasets, use queries and visualisations, and turn findings into clear, useful information.</p><div class="tag-list"><span>Python</span><span>SQL</span><span>Dashboards</span></div></article></div></div></section>
+<section class="section section-alt" id="projects"><div class="container"><div class="section-heading"><p class="eyebrow">04 / SELECTED WORK</p><h2>Projects & <span class="gradient-text">experiments.</span></h2><p class="section-intro">A mix of web development and data-focused work. Add repository and demo links as each project is published.</p></div>
+<div class="filter-row" role="group" aria-label="Filter projects"><button class="filter-button active" data-filter="all" aria-pressed="true">All projects</button><button class="filter-button" data-filter="web" aria-pressed="false">Web Development</button><button class="filter-button" data-filter="data" aria-pressed="false">Data & AI</button></div>
+<div class="projects-grid">
+<article class="project-card" data-category="web"><div class="project-top"><span class="project-label">WEB DEVELOPMENT</span><span class="project-index">01</span></div><h3>Personal Portfolio</h3><p>A responsive portfolio website to present my profile, technical skills and work in one place.</p><div class="project-tech"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a class="project-link" href="https://github.com/Dandetikarakshitha/My-Portfolio" target="_blank" rel="noopener noreferrer">View repository ↗</a></article>
+<article class="project-card" data-category="web"><div class="project-top"><span class="project-label">WEB DEVELOPMENT</span><span class="project-index">02</span></div><h3>Weather Dashboard</h3><p>A weather dashboard project focused on presenting weather information in an accessible interface.</p><div class="project-tech"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>API</span></div><span class="project-footnote">Add live demo or repository URL</span></article>
+<article class="project-card project-placeholder" data-category="data"><div class="project-top"><span class="project-label">DATA ANALYTICS</span><span class="project-index">03</span></div><h3>Data Analysis Project</h3><p>Showcase a completed analysis with its business question, dataset, cleaning process, visualisations and key findings.</p><div class="project-tech"><span>Python</span><span>Pandas</span><span>EDA</span></div><span class="project-footnote">Add your completed project</span></article>
+<article class="project-card project-placeholder" data-category="data"><div class="project-top"><span class="project-label">AI & GENERATIVE AI</span><span class="project-index">04</span></div><h3>AI-Assisted Analytics</h3><p>Demonstrate a real workflow where Generative AI supports data querying, analysis or reporting, including how results were checked.</p><div class="project-tech"><span>Generative AI</span><span>Prompt Engineering</span><span>Analytics</span></div><span class="project-footnote">Add your completed project</span></article>
+</div></div></section>
+<section class="section" id="education"><div class="container"><div class="section-heading"><p class="eyebrow">05 / BACKGROUND</p><h2>Education & <span class="gradient-text">learning.</span></h2></div>
+<div class="timeline-card"><span class="timeline-mark"></span><div><p class="card-kicker">EDUCATION</p><h3>Computer Science Engineering</h3><p>Currently pursuing my studies in Computer Science Engineering.</p><p class="small-note">Add your college name, university and expected graduation year.</p></div></div>
+<div class="timeline-card"><span class="timeline-mark"></span><div><p class="card-kicker">CONTINUOUS LEARNING</p><h3>Web Development, Data Analytics & AI</h3><p>Continuously developing practical skills through coursework, exercises and personal projects.</p><p class="small-note">Add verified certifications and credential links when available.</p></div></div></div></section>
+<section class="section contact-section" id="contact"><div class="container contact-inner"><p class="eyebrow">06 / CONTACT</p><h2>Let's build something<br><span class="gradient-text">meaningful.</span></h2><p>Interested in web development, data analytics or collaborative learning? Let's connect.</p><div class="hero-actions"><a class="button button-primary" href="https://www.linkedin.com/in/dandetikar-akshitha-bai-3b498837a/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a class="button button-secondary" href="https://github.com/Dandetikarakshitha" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div></section>
+</main>
+<footer class="footer"><div class="container footer-inner"><a class="logo" href="#home">AKSHI<span>.</span></a><p>Designed & built by Dandetikar Akshitha Bai</p><a href="#home">Back to top ↑</a></div></footer>
+</body></html>
